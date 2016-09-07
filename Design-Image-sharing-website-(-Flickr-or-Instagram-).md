@@ -21,3 +21,12 @@ b. highly available.
 c. Consistency.
 d. Cost effective.
 ```
+
+#### 3. Dive Deep:
+
+```
+* Download Speed: Upload Speed => 3:1
+* Read will be mostly from cache and writes will have to be written to DB(SSDs) eventually,    
+  DB writes will be slower than the reads.
+* It makes sense to have different services for reads and writes.
+```
