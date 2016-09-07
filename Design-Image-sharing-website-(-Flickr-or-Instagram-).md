@@ -30,3 +30,7 @@ d. Cost effective.
   DB writes will be slower than the reads.
 * It makes sense to have different services for reads and writes.
 ```
+
+- Webservers like Apache have upper limit of 500-1000 simultaneous connections, writes can quickly exhaust them. Writes tend to maintain open connection for the duration of the upload.
+- Makes sense to have read and write service separately and scale them independently.
+- Read and Write service can optimize their own performance with service-appropriate methods (for example, queuing up requests, or caching popular images
