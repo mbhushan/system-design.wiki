@@ -37,9 +37,15 @@ d. Cost effective.
 
 #### Key Ideas:
 ```
-1. Photos should be served quickly to facilitate a good user experience. To achieve high throughput and low latency we must require at most one disk operation per read. We can accomplish this by keeping all metadata in main memory.
+1. Photos should be served quickly to facilitate a good user experience. To achieve 
+high throughput and low latency we must require at most one disk operation per read. 
+We can accomplish this by keeping all metadata in main memory.
 
-2. system would still generally incur 3 disk operations to fetch an image: one to read the directory metadata into memory, a second to load the inode into memory, and a third to read the file contents.
+2. system would still generally incur 3 disk operations to fetch an image: one to 
+read the directory metadata into memory, a second to load the inode into memory, 
+and a third to read the file contents.
 
-3. Application metadata describes the information needed to con- struct a URL that a browser can use to retrieve a photo. Filesystem metadata identifies the data necessary for a host to retrieve the photos that reside on that host’s disk.
+3. Application metadata describes the information needed to con- struct a URL that 
+a browser can use to retrieve a photo. Filesystem metadata identifies the data necessary 
+for a host to retrieve the photos that reside on that host’s disk.
 ```
