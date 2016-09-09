@@ -45,7 +45,9 @@ We can accomplish this by keeping all metadata in main memory.
 read the directory metadata into memory, a second to load the inode into memory, 
 and a third to read the file contents.
 
-3. Application metadata describes the information needed to con- struct a URL that 
+3. Application metadata describes the information needed to construct a URL that 
 a browser can use to retrieve a photo. Filesystem metadata identifies the data necessary 
 for a host to retrieve the photos that reside on that host’s disk.
+
+4. http://⟨CDN⟩/⟨Cache⟩/⟨Machine id⟩/⟨Logical volume, Photo⟩
 ```
